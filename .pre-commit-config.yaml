@@ -76,3 +76,5 @@ repos:
         language: system
         files: ^src/
         types: [python]
+
+default_install_hook_types: [pre-commit, pre-push, commit-msg]

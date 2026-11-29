@@ -87,7 +87,7 @@ def configure(
             Python dictionary. Alternately, a JSON source string may be
             passed to this parameter. When editing existing tags, it is
             generally easier to retrieve the Tag configurations with
-            system.Tag.getConfiguration, modify the results of the
+            system.tag.getConfiguration, modify the results of the
             getConfiguration call, and then write the new configuration
             to the parent folder of the existing Tag(s).
         collisionPolicy: The action to take when a Tag or folder with
@@ -238,6 +238,7 @@ def getConfiguration(
          A List of Tag dictionaries. Nested Tags are placed in a list
          marked as "tags" in the dictionary.
     """
+    print(basePath, recursive, overridesOnly, getChildren)
     return (
         [
             {
