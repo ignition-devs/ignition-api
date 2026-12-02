@@ -10,6 +10,7 @@ __all__ = [
     "alterDock",
     "alterLogging",
     "authenticationChallenge",
+    "closeAllPopups",
     "closeDock",
     "closePage",
     "closePopup",
@@ -149,6 +150,24 @@ def authenticationChallenge(
             value of "self" (same window) is used. Optional.
     """
     builtins.print(sessionId, pageId, idp, forceAuth, timeout, payload, framing)
+
+
+def closeAllPopups(sessionId="current_session", pageId="current_page"):
+    # type: (Union[str, unicode], Union[str, unicode]) -> None
+    """Closes all open popups on the page with the given pageId, or on
+    all pages in the Session with the given sessionId if no pageId is
+    provided.
+
+    If neither a pageId nor a sessionId is provided, all open popups on
+    every page in the current Session are closed.
+
+    Args:
+        sessionId: Identifier of the Session to target. If omitted, the
+            current Session will be used automatically. Optional.
+        pageId: Identifier of the page to target. If omitted, the
+            current page will be used automatically. Optional.
+    """
+    builtins.print(id, sessionId, pageId)
 
 
 def closeDock(

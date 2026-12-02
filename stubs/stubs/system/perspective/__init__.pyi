@@ -24,6 +24,9 @@ def authenticationChallenge(
     payload: Optional[Dict[Union[str, unicode], Any]] = ...,
     framing: Union[str, unicode] = ...,
 ) -> None: ...
+def closeAllPopups(
+    sessionId: Union[str, unicode] = ..., pageId: Union[str, unicode] = ...
+) -> None: ...
 def closeDock(
     id: Union[str, unicode],
     sessionId: Union[str, unicode] = ...,
