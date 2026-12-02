@@ -21,7 +21,7 @@ repos:
         language_version: python3.12
         files: ^src/
   - repo: https://github.com/PyCQA/isort
-    rev: 10.0.0b2
+    rev: 10.0.0b3
     hooks:
       - id: isort
         name: isort-package
@@ -63,7 +63,7 @@ repos:
         exclude: ^src/(ch|com|org)/
         args: [--config=tox.ini]
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: v4.19.3
+    rev: v4.20.1
     hooks:
       - id: commitizen
       - id: commitizen-branch
