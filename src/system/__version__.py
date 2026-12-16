@@ -1,4 +1,4 @@
 """Package information."""
 
-__version__ = "8.1.55"
-__build__ = "2026091508"
+__version__ = "8.1.57"
+__build__ = "2026121510"
