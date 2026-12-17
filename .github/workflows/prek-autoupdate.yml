@@ -1,4 +1,4 @@
-name: pre-commit-autoupdate
+name: prek-autoupdate
 
 on:
   schedule:
@@ -6,16 +6,16 @@ on:
   workflow_dispatch:
 
 jobs:
-  pre-commit-autoupdate:
+  prek-autoupdate:
     strategy:
       matrix:
         branch: ['8.1', '8.3', '2027']
       fail-fast: false
-    uses: coatl-dev/workflows/.github/workflows/pre-commit-autoupdate.yml@c162b4f86c1f53e67214af8cf85fca77d41492d5 # v7.1.7
+    uses: coatl-dev/workflows/.github/workflows/prek-autoupdate.yml@c162b4f86c1f53e67214af8cf85fca77d41492d5 # v7.1.7
     with:
       autoupdate-branch:  '${{ matrix.branch }}'
       checkout-ref: ${{ matrix.branch }}
-      pr-branch: ${{ matrix.branch }}-coatl-dev-pre-commit-autoupdate
+      pr-branch: ${{ matrix.branch }}-coatl-dev-prek-autoupdate
     secrets:
       gh-token: ${{ secrets.COATL_BOT_GH_TOKEN }}
       gpg-sign-passphrase: ${{ secrets.COATL_BOT_GPG_PASSPHRASE }}
