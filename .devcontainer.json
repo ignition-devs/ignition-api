@@ -4,7 +4,7 @@
   "workspaceMount": "source=${localWorkspaceFolder},target=${containerWorkspaceFolder},type=bind",
   "workspaceFolder": "/workspaces/ignition-api",
   "mounts": [
-    "source=pre-commit-cache,target=/root/.cache/pre-commit,type=volume",
+    "source=prek-cache,target=/root/.cache/prek,type=volume",
     "source=ignition-api-2027-tox,target=${containerWorkspaceFolder}/.tox,type=volume",
     "source=ignition-api-2027-tox-stubs,target=${containerWorkspaceFolder}/stubs/.tox,type=volume"
   ],
@@ -21,7 +21,7 @@
     }
   },
   "postCreateCommand": {
-    "pre-commit": "pre-commit install",
+    "prek": "prek install",
     "dev-requirements": "python2 -m pip install --requirement requirements.txt"
   }
 }

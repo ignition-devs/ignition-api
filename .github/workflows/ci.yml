@@ -9,8 +9,8 @@ on:
       - '2027'
 
 jobs:
-  pre-commit:
-    uses: coatl-dev/workflows/.github/workflows/pre-commit.yml@c162b4f86c1f53e67214af8cf85fca77d41492d5 # v7.1.7
+  prek:
+    uses: coatl-dev/workflows/.github/workflows/prek.yml@c162b4f86c1f53e67214af8cf85fca77d41492d5 # v7.1.7
     with:
       checkout-ref: ${{ github.ref }}
       skip-hooks: 'pylint'
